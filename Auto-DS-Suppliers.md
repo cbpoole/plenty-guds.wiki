@@ -20,7 +20,7 @@
 | DH Gate                | [DH Gate](https://www.dhgate.com/)                  | A wholesale marketplace for various goods.          |
 | Ebay                    | [Ebay](https://www.ebay.com/)                        | An online auction and shopping website.             |
 | Etsy                    | [Etsy](https://www.etsy.com/)                        | An e-commerce platform for handmade and vintage items. |
-| Gearbest                | [Gearbest](https://www.gearbest.com/)                | An online store specializing in electronics and gadgets. |
+| Gearbest                | [Gearbest](https://www.gearbest.ma/?currency=USD)                | An online store specializing in electronics and gadgets. |
 | Home Depot              | [Home Depot](https://www.homedepot.com/)             | A home improvement and construction retailer.        |
 | Kmart                   | [Kmart](https://www.kmart.com/)                      | A discount department store with various products.   |
 | Kohls                   | [Kohls](https://www.kohls.com/)                      | A retail chain offering clothing, home goods, and more. |
